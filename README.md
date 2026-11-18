@@ -12,6 +12,10 @@
 Shi X., Zhang Y., Yu M., Zhang L. "Deep learning for enhanced risk management: a novel approach to analyzing financial reports." *PeerJ Computer Science* 2025; 11: e2661.
 [doi:10.7717/peerj-cs.2661](https://doi.org/10.7717/peerj-cs.2661) · [Europe PMC](https://europepmc.org/article/PMC/PMC11784821).
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Dataset
 
 `financial_reports.csv` is Supplemental Information 1 ("Dataset"), copied unchanged: 100 rows with the columns Company Name, Report Date, the seven numeric columns above, and Textual Disclosures.
@@ -180,7 +184,3 @@ cd rngdetect_replay_kit && python replay.py && octave --no-gui --quiet replay.m
 ```
 
 **Funding stated** (Funding statement). "The authors received no funding for this work."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
